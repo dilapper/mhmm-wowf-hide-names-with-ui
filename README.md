@@ -9,9 +9,9 @@ Based on the Classic addon FlyCandy, rewritten to be safe on WoW: Forever
 settings are saved before they are switched off).
 
 ## Install
-Copy the `HideUINames` folder into `World of Warcraft\_forever_\Interface\AddOns\`.
+Copy the `MhmmHideNamesWithUI` folder into `World of Warcraft\_forever_\Interface\AddOns\`.
 
 ## Use
-Press Alt+Z. No settings. `/huin` lists which name settings exist on your client (for troubleshooting).
+Press Alt+Z. No settings. `/mhmmhuin` lists which name settings exist on your client (for troubleshooting).
 
 A WoW Forever Addon created by and for the Mhmm Guild, developed using AI. These Addons are simple, lightweight and QOL.

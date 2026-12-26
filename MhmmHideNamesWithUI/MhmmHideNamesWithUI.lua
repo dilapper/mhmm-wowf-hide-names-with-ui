@@ -53,13 +53,13 @@ local function SetCVarSafe(name, value)
 end
 
 local function DB()
-    if type(HideUINamesDB) ~= "table" then
-        HideUINamesDB = {}
+    if type(MhmmHideNamesWithUIDB) ~= "table" then
+        MhmmHideNamesWithUIDB = {}
     end
-    if type(HideUINamesDB.values) ~= "table" then
-        HideUINamesDB.values = {}
+    if type(MhmmHideNamesWithUIDB.values) ~= "table" then
+        MhmmHideNamesWithUIDB.values = {}
     end
-    return HideUINamesDB
+    return MhmmHideNamesWithUIDB
 end
 
 -- True while we have switched the names off and not yet restored them.
@@ -135,11 +135,11 @@ events:SetScript("OnEvent", (function(handler)
     end
 end)(events:GetScript("OnEvent")))
 
--- /huin: shows which settings exist on this client and their values, so a
+-- /mhmmhuin: shows which settings exist on this client and their values, so a
 -- name that still shows can be traced to a missing setting.
-SLASH_HIDEUINAMES1 = "/huin"
-SLASH_HIDEUINAMES2 = "/hideuinames"
-SlashCmdList.HIDEUINAMES = Safe(function()
+SLASH_MHMMHIDENAMESWITHUI1 = "/mhmmhuin"
+SLASH_MHMMHIDENAMESWITHUI2 = "/mhmmhidenames"
+SlashCmdList.MHMMHIDENAMESWITHUI = Safe(function()
     local db = DB()
     print(PREFIX .. "names currently hidden: " .. tostring(namesHidden))
     for _, name in ipairs(CVARS) do
