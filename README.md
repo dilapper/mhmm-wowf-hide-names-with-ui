@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Mhmm Hide Names With UI icon" width="128">
+
 # Mhmm Hide Names With UI
 
 Hides all unit name tags (players, NPCs,
