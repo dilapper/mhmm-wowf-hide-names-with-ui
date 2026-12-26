@@ -36,7 +36,7 @@ local CVARS = {
     "nameplateShowFriendlyMinions",
 }
 
-local PREFIX = "|cff33ff99HideUINames|r "
+local PREFIX = "|cff33ff99Mhmm Hide Names With UI|r "
 
 local function GetCVarSafe(name)
     local getter = (C_CVar and C_CVar.GetCVar) or GetCVar
