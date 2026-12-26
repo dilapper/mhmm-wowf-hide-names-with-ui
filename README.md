@@ -1,6 +1,6 @@
-# HideUINames
+# Mhmm Hide Names With UI
 
-A World of Warcraft: Forever addon that hides all unit name tags (players, NPCs,
+Hides all unit name tags (players, NPCs,
 guild names, PvP titles, pets, guardians, totems) while the UI is hidden
 (Alt+Z), and restores your own name settings when the UI comes back.
 
@@ -13,3 +13,5 @@ Copy the `HideUINames` folder into `World of Warcraft\_forever_\Interface\AddOns
 
 ## Use
 Press Alt+Z. No settings. `/huin` lists which name settings exist on your client (for troubleshooting).
+
+A WoW Forever Addon created by and for the Mhmm Guild, developed using AI. These Addons are simple, lightweight and QOL.
