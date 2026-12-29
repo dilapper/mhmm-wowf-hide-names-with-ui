@@ -135,10 +135,9 @@ events:SetScript("OnEvent", (function(handler)
     end
 end)(events:GetScript("OnEvent")))
 
--- /mhmmhuin: shows which settings exist on this client and their values, so a
+-- /mhmmhidenames: shows which settings exist on this client and their values, so a
 -- name that still shows can be traced to a missing setting.
-SLASH_MHMMHIDENAMESWITHUI1 = "/mhmmhuin"
-SLASH_MHMMHIDENAMESWITHUI2 = "/mhmmhidenames"
+SLASH_MHMMHIDENAMESWITHUI1 = "/mhmmhidenames"
 SlashCmdList.MHMMHIDENAMESWITHUI = Safe(function()
     local db = DB()
     print(PREFIX .. "names currently hidden: " .. tostring(namesHidden))
