@@ -14,6 +14,6 @@ settings are saved before they are switched off).
 Copy the `MhmmHideNamesWithUI` folder into `World of Warcraft\_forever_\Interface\AddOns\`.
 
 ## Use
-Press Alt+Z. No settings. `/mhmmhuin` lists which name settings exist on your client (for troubleshooting).
+Press Alt+Z. No settings. `/mhmmhidenames` lists which name settings exist on your client (for troubleshooting).
 
 A WoW Forever Addon created by and for the Mhmm Guild, developed using AI. These Addons are simple, lightweight and QOL.
